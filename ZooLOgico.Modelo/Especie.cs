@@ -1,0 +1,18 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel.DataAnnotations;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ZooLOgico.Modelo
+{
+    public class Especie
+    {
+        [Key] public int Id { get; set; }
+        public string NombreComun { get; set; }
+
+        // Navegacion
+        public List<Animal>? Animales { get; set; }
+    }
+}
